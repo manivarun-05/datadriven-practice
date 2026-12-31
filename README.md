@@ -1,2 +1,17 @@
-# datadriven-practice
-Scored data engineering practice from datadriven.io
+# mossy_parrot_4568's data engineering practice
+
+Scored work from [DataDriven](https://datadriven.io/u/mossy_parrot_4568), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
+
+<!-- datadriven:index:start -->
+
+## Practice
+
+| Problem | Domain | Difficulty | Solved |
+|---|---|---|---|
+| [Actually Available](./practice/spark/actually-available) | Spark | Easy | 2026-12-25 |
+
+<!-- datadriven:index:end -->
+
+---
+
+Synced by [DataDriven](https://datadriven.io). Solve a problem there and it lands here.
