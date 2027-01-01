@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mossy_parrot_4568), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Lifetime of Shopping](./practice/spark/a-lifetime-of-shopping) | Spark | Easy | 2027-01-01 |
 | [A Fresh Coat of Paint](./practice/spark/a-fresh-coat-of-paint) | Spark | Easy | 2026-12-31 |
 | [Actually Available](./practice/spark/actually-available) | Spark | Easy | 2026-12-25 |
 
