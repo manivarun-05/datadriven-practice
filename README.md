@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mossy_parrot_4568), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [First Impressions](./practice/spark/first-impressions) | Spark | Easy | 2027-01-02 |
 | [Morning Noise](./practice/spark/morning-noise) | Spark | Easy | 2027-01-02 |
 | [The Good Stuff](./practice/spark/the-good-stuff) | Spark | Easy | 2027-01-02 |
 | [All Green](./practice/spark/all-green) | Spark | Easy | 2027-01-02 |
