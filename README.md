@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mossy_parrot_4568), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Good Stuff](./practice/spark/the-good-stuff) | Spark | Easy | 2027-01-02 |
 | [All Green](./practice/spark/all-green) | Spark | Easy | 2027-01-02 |
 | [Below the Line](./practice/spark/below-the-line) | Spark | Easy | 2027-01-01 |
 | [A Lifetime of Shopping](./practice/spark/a-lifetime-of-shopping) | Spark | Easy | 2027-01-01 |
